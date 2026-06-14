@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:eco="http://www.semanticweb.org/ontologies/ecommerce#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#CustomerAlice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <eco:customerName>Alice Rossi</eco:customerName>
+    <eco:customerEmail>alice.rossi@example.com</eco:customerEmail>
+    <eco:hasAddress rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#AddressAlice"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#CustomerBob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <eco:customerName>Bob Verdi</eco:customerName>
+    <eco:customerEmail>bob.verdi@example.com</eco:customerEmail>
+    <eco:hasAddress rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#AddressBob"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#reviewWrittenBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#brandName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Brand"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#SellerTechHub">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <eco:sellerName>TechHub Store</eco:sellerName>
+    <eco:sellerRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.7</eco:sellerRating>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#DiscountedProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A product that has at least one active discount.</rdfs:comment>
+    <owl:equivalentClass rdf:nodeID="Nf41b43d3b77048cd9ea8c5b9515c72fd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#paymentStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#SamsungTV">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ElectronicsProduct"/>
+    <eco:productName>Samsung QLED 55" TV</eco:productName>
+    <eco:productDescription>4K QLED Smart TV with Quantum HDR.</eco:productDescription>
+    <eco:price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">799.99</eco:price>
+    <eco:stockQuantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">20</eco:stockQuantity>
+    <eco:sku>SKU-SAM-TV55</eco:sku>
+    <eco:weight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17.5</eco:weight>
+    <eco:belongsToCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Electronics"/>
+    <eco:soldBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#SellerTechHub"/>
+    <eco:hasBrand rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#BrandSamsung"/>
+    <eco:hasDiscount rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#SummerSale10"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#BrandNike">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Brand"/>
+    <eco:brandName>Nike</eco:brandName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Order003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <eco:orderDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-05-10T09:00:00</eco:orderDate>
+    <eco:orderStatus>Processing</eco:orderStatus>
+    <eco:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1999.99</eco:totalAmount>
+    <eco:placedBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#CustomerAlice"/>
+    <eco:hasOrderItem rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem003"/>
+    <eco:shippedTo rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#AddressAlice"/>
+    <eco:hasPayment rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#customerName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#HomeAppliances">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Home Appliances</eco:categoryName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bde5658395b4ec39901856292d794de">
+    <rdf:first rdf:nodeID="N3bd7faf95d7341ce94c2fadba290a2f3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Order002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <eco:orderDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-04-02T14:00:00</eco:orderDate>
+    <eco:orderStatus>Shipped</eco:orderStatus>
+    <eco:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">259.98</eco:totalAmount>
+    <eco:placedBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#CustomerBob"/>
+    <eco:hasOrderItem rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem002"/>
+    <eco:shippedTo rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#AddressBob"/>
+    <eco:hasPayment rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment002"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasDiscount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Discount"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Discount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A price reduction applicable to a product.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Review">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A customer review with rating.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N403f1da9181049d2a6de4ee94c925803"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8da34692ae44976bf2835c66c99faf8">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#BookProduct"/>
+    <rdf:rest rdf:nodeID="N7f513640e94c4ff2ac987cbe8925ff4d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#soldBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#sells"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#MacBookPro">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ElectronicsProduct"/>
+    <eco:productName>MacBook Pro 14" M3</eco:productName>
+    <eco:productDescription>Apple M3 chip, 16GB RAM, 512GB SSD.</eco:productDescription>
+    <eco:price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1999.99</eco:price>
+    <eco:stockQuantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">30</eco:stockQuantity>
+    <eco:sku>SKU-APL-MBP14M3</eco:sku>
+    <eco:weight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.61</eco:weight>
+    <eco:belongsToCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Laptops"/>
+    <eco:soldBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#SellerTechHub"/>
+    <eco:hasBrand rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#BrandApple"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3cd909e4d63e44a3a54506c47a8dd201">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <rdf:rest rdf:nodeID="N86290c46a1fb435997dfd187a206576f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasPayment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#unitPrice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1454242557c44f0fb4e6e19c93a19402">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#productName"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasOrderItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#paymentMethod">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasAddress">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#totalAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <dc:title>E-Commerce Product Ontology</dc:title>
+    <dc:description>OWL 2.0 ontology for e-commerce: products, categories, customers, orders, reviews, sellers.</dc:description>
+    <dc:creator>Student Project – Knowledge Representation</dc:creator>
+    <owl:versionInfo>1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#productName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#quantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3bc86fe450f44ab8a47dd7ec1348e39c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#belongsToCategory"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Smartphones">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Smartphones</eco:categoryName>
+    <eco:hasSubCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Electronics"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#FoodProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Edible consumable products.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f513640e94c4ff2ac987cbe8925ff4d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#HomeApplianceProduct"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Address">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A physical shipping or billing address.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#placedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#hasPlaced"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#PremiumCustomer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Customer with 5 or more orders.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <owl:equivalentClass rdf:nodeID="N0b4790eb4a3e442a8c42f1d271dac4fb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3b51c4f9ad0c45f2ac26ab84aad48f13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nffe2f28631ea4100abc01accc8600696"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#iPhone15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ElectronicsProduct"/>
+    <eco:productName>iPhone 15 Pro</eco:productName>
+    <eco:productDescription>Apple flagship with A17 Pro chip.</eco:productDescription>
+    <eco:price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1199.99</eco:price>
+    <eco:stockQuantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50</eco:stockQuantity>
+    <eco:sku>SKU-APL-IP15P</eco:sku>
+    <eco:weight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.187</eco:weight>
+    <eco:belongsToCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Smartphones"/>
+    <eco:soldBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#SellerTechHub"/>
+    <eco:hasBrand rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#BrandApple"/>
+    <eco:hasReview rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#postalCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#sku">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c7c0aeee9464a79ba2e4393eaf939f4">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ClothingProduct"/>
+    <rdf:rest rdf:nodeID="N8ab3cd67c8d84192ba4459d667ac3726"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#weight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2b62dbb44ff841f9943651efacca660b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#hasOrderItem"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Order">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A purchase transaction by a customer.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N7c662818271a4cb6be787d1ebf231cb0"/>
+    <rdfs:subClassOf rdf:nodeID="N2b62dbb44ff841f9943651efacca660b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7c662818271a4cb6be787d1ebf231cb0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#placedBy"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#orderDate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#NikeAirMax">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ClothingProduct"/>
+    <eco:productName>Nike Air Max 270</eco:productName>
+    <eco:productDescription>Lightweight running shoes.</eco:productDescription>
+    <eco:price rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">129.99</eco:price>
+    <eco:stockQuantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">200</eco:stockQuantity>
+    <eco:sku>SKU-NIK-AM270</eco:sku>
+    <eco:weight rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.32</eco:weight>
+    <eco:belongsToCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Clothing"/>
+    <eco:soldBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#SellerFashionWorld"/>
+    <eco:hasBrand rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#BrandNike"/>
+    <eco:hasReview rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review002"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasReview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#productDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#BrandApple">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Brand"/>
+    <eco:brandName>Apple</eco:brandName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Category">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A grouping classification for products.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#orderStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#belongsToCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#ClothingProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Garments and fashion items.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N86290c46a1fb435997dfd187a206576f">
+    <rdf:first rdf:nodeID="N13355c62cd004ef394f9fd04279d0e8a"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Laptops">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Laptops</eco:categoryName>
+    <eco:hasSubCategory rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Electronics"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#BrandSamsung">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Brand"/>
+    <eco:brandName>Samsung</eco:brandName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Order001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <eco:orderDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2025-03-15T10:30:00</eco:orderDate>
+    <eco:orderStatus>Delivered</eco:orderStatus>
+    <eco:totalAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1199.99</eco:totalAmount>
+    <eco:placedBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#CustomerAlice"/>
+    <eco:hasOrderItem rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem001"/>
+    <eco:shippedTo rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#AddressAlice"/>
+    <eco:hasPayment rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment001"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#containsProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#InStockProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Product with positive stock quantity.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#SummerSale10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Discount"/>
+    <eco:discountCode>SUMMER10</eco:discountCode>
+    <eco:discountPercentage rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10.0</eco:discountPercentage>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Product">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A product available for purchase.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N1454242557c44f0fb4e6e19c93a19402"/>
+    <rdfs:subClassOf rdf:nodeID="N8992b5935f144039aecfd79cdd3d8102"/>
+    <rdfs:subClassOf rdf:nodeID="N3bc86fe450f44ab8a47dd7ec1348e39c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#SellerFashionWorld">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <eco:sellerName>Fashion World</eco:sellerName>
+    <eco:sellerRating rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.3</eco:sellerRating>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Clothing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Clothing</eco:categoryName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Brand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>The manufacturer or brand of a product.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Payment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Payment information for an order.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Electronics">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Electronics</eco:categoryName>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8ab3cd67c8d84192ba4459d667ac3726">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#FoodProduct"/>
+    <rdf:rest rdf:nodeID="Nb8da34692ae44976bf2835c66c99faf8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#discountCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Discount"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#country">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Payment001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment"/>
+    <eco:paymentMethod>Credit Card</eco:paymentMethod>
+    <eco:paymentStatus>Completed</eco:paymentStatus>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3bd7faf95d7341ce94c2fadba290a2f3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#hasDiscount"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#price">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#HomeApplianceProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Appliances used at home.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#AddressAlice">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <eco:street>Via Roma 10</eco:street>
+    <eco:city>Milano</eco:city>
+    <eco:country>Italy</eco:country>
+    <eco:postalCode>20100</eco:postalCode>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nffe2f28631ea4100abc01accc8600696">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#ElectronicsProduct"/>
+    <rdf:rest rdf:nodeID="N1c7c0aeee9464a79ba2e4393eaf939f4"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#discountPercentage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Discount"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2bc397d978724868bb1871960ca0ff82">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#customerEmail"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf41b43d3b77048cd9ea8c5b9515c72fd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N091f8780411b427ba34d631b7d27bdea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasPlaced">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#placedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasSubCategory">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#customerEmail">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Customer"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#OrderItem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A line item in an order.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Review001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+    <eco:reviewText>Excellent phone, camera quality is outstanding!</eco:reviewText>
+    <eco:rating rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</eco:rating>
+    <eco:reviewWrittenBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#CustomerAlice"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Seller">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A business entity that sells products.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#OrderItem001">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <eco:itemRefersToProduct rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#iPhone15"/>
+    <eco:quantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</eco:quantity>
+    <eco:unitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1199.99</eco:unitPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Books">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <eco:categoryName>Books</eco:categoryName>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#sellerName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#sells">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#soldBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#itemRefersToProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#BookProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Physical or digital books.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#street">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#categoryName">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Category"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd8c4212076534f61bb5f3029c8439d41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#OrderItem002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <eco:itemRefersToProduct rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#NikeAirMax"/>
+    <eco:quantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</eco:quantity>
+    <eco:unitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">129.99</eco:unitPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Payment002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Payment"/>
+    <eco:paymentMethod>PayPal</eco:paymentMethod>
+    <eco:paymentStatus>Completed</eco:paymentStatus>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#sellerRating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Seller"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#stockQuantity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#AddressBob">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <eco:street>Corso Venezia 5</eco:street>
+    <eco:city>Torino</eco:city>
+    <eco:country>Italy</eco:country>
+    <eco:postalCode>10121</eco:postalCode>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#city">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#ElectronicsProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>Electronic devices and accessories.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Review002">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+    <eco:reviewText>Good shoes, very comfortable for daily running.</eco:reviewText>
+    <eco:rating rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</eco:rating>
+    <eco:reviewWrittenBy rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#CustomerBob"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#OrderItem003">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#OrderItem"/>
+    <eco:itemRefersToProduct rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#MacBookPro"/>
+    <eco:quantity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</eco:quantity>
+    <eco:unitPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1999.99</eco:unitPrice>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#reviewText">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b4790eb4a3e442a8c42f1d271dac4fb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3cd909e4d63e44a3a54506c47a8dd201"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#hasBrand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Brand"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8992b5935f144039aecfd79cdd3d8102">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#price"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#shippedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Order"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Address"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#rating">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Review"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N091f8780411b427ba34d631b7d27bdea">
+    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#Product"/>
+    <rdf:rest rdf:nodeID="N9bde5658395b4ec39901856292d794de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N403f1da9181049d2a6de4ee94c925803">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#reviewWrittenBy"/>
+    <owl:cardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:cardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13355c62cd004ef394f9fd04279d0e8a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/ecommerce#hasPlaced"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">5</owl:minCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/ecommerce#Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment>A registered customer who can place orders.</rdfs:comment>
+    <rdfs:subClassOf rdf:nodeID="N2bc397d978724868bb1871960ca0ff82"/>
+  </rdf:Description>
+</rdf:RDF>
